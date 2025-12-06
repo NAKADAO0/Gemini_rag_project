@@ -1,0 +1,28 @@
+# filepath: e:\python_project\RAG_project\.gitignore
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 环境变量与密钥 (非常重要！)
+.env
+
+# 数据库文件 (通常不上传本地向量库，除非是演示数据)
+chroma.db/
+
+# IDE 配置
+.vscode/
+.idea/
+
+# 临时输出文件
+static/chunks.txt
+static/answer.txt
+chunks_output.txt
+rag_answer.txt
+
+# Jupyter Notebook 检查点
+.ipynb_checkpoints/
